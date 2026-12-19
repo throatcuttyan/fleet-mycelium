@@ -1,0 +1,36 @@
+{
+  "secret": "101101",
+  "results": [
+    {
+      "bit": "1",
+      "sender_work": 870413,
+      "probe_s": 0.7077
+    },
+    {
+      "bit": "0",
+      "sender_work": 0,
+      "probe_s": 0.6571
+    },
+    {
+      "bit": "1",
+      "sender_work": 859775,
+      "probe_s": 0.6533
+    },
+    {
+      "bit": "1",
+      "sender_work": 718034,
+      "probe_s": 0.6857
+    },
+    {
+      "bit": "0",
+      "sender_work": 0,
+      "probe_s": 0.6644
+    },
+    {
+      "bit": "1",
+      "sender_work": 805830,
+      "probe_s": 0.7147
+    }
+  ]
+}
+cached_read_times_s [0.0053, 0.0058, 0.0013, 0.0012, 0.0013]
