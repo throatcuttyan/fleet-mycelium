@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-19",
+ "loadavg_start": [
+  "2.09",
+  "1.18",
+  "0.73"
+ ],
+ "cores": 4,
+ "hash_iters_per_task": 3000,
+ "buckets_per_burst": {
+  "internal": 1000000000,
+  "public-web": 200,
+  "existing-boards": 30,
+  "own-channels": 20
+ },
+ "scale_100": {
+  "nodes": 100,
+  "wall_s": 0.179,
+  "cpu_s": 0.231,
+  "throughput_tasks_per_s": 557.4,
+  "ms_per_task_wall": 1.794,
+  "countries": 96,
+  "timezones": 96,
+  "roles": {
+   "traveler": 24,
+   "conversation_tender": 16,
+   "protection_watcher": 14,
+   "bounty_program_scout": 8,
+   "music_content": 10,
+   "housing_scout": 8,
+   "researcher": 6,
+   "checker_qc": 6,
+   "memory_librarian": 4,
+   "coordinator": 4
+  },
+  "lanes": 10,
+  "checkers": 6,
+  "qc_pass": 95,
+  "qc_reject": 5,
+  "qc_reject_by_defect": {
+   "silent": 2,
+   "basic": 2,
+   "repeat": 1
+  },
+  "outward_routed": 87,
+  "outward_rate_blocked": 8,
+  "buckets_left": {
+   "public-web": 166,
+   "existing-boards": 0,
+   "own-channels": 10
+  },
+  "raw_event_bytes": 25105,
+  "digest_bytes": 139,
+  "digest_compression_x": 180.6,
+  "coordinator_digests": 1,
+  "senior_digests": 1,
+  "exception_events": 13,
+  "exception_categories_to_buddy": 2,
+  "errors": 0,
+  "all_wall_s": [
+   0.333,
+   0.13,
+   0.179
+  ]
+ },
+ "scale_1000": {
+  "nodes": 1000,
+  "wall_s": 1.686,
+  "cpu_s": 2.219,
+  "throughput_tasks_per_s": 593.1,
+  "ms_per_task_wall": 1.686,
+  "countries": 96,
+  "timezones": 96,
+  "roles": {
+   "traveler": 203,
+   "conversation_tender": 142,
+   "protection_watcher": 140,
+   "bounty_program_scout": 64,
+   "music_content": 81,
+   "housing_scout": 80,
+   "researcher": 132,
+   "checker_qc": 62,
+   "memory_librarian": 22,
+   "coordinator": 15,
+   "builder": 59
+  },
+  "lanes": 11,
+  "checkers": 62,
+  "qc_pass": 950,
+  "qc_reject": 50,
+  "qc_reject_by_defect": {
+   "silent": 17,
+   "basic": 17,
+   "repeat": 16
+  },
+  "outward_routed": 400,
+  "outward_rate_blocked": 550,
+  "buckets_left": {
+   "public-web": 0,
+   "existing-boards": 0,
+   "own-channels": 0
+  },
+  "raw_event_bytes": 250070,
+  "digest_bytes": 395,
+  "digest_compression_x": 633.1,
+  "coordinator_digests": 10,
+  "senior_digests": 1,
+  "exception_events": 600,
+  "exception_categories_to_buddy": 2,
+  "errors": 0,
+  "all_wall_s": [
+   1.775,
+   1.631,
+   1.686
+  ]
+ },
+ "side_channel": {
+  "quiet_blind_64bit_core2": {
+   "mode": "v2_manchester_hamming_crc_arq",
+   "half_slot_ms": 8.0,
+   "bit_period_ms": 16.0,
+   "core": 2,
+   "payload_bytes": 8,
+   "attempts_used": 1,
+   "attempt_raw_coded_errors": [
+    0
+   ],
+   "attempt_crc_ok": [
+    true
+   ],
+   "attempt_half_slot_ms": [
+    8.0
+   ],
+   "total_raw_coded_errors": 0,
+   "total_raw_coded_bits": 140,
+   "total_hamming_corrections": 0,
+   "total_air_seconds": 2.624,
+   "latency_seconds_per_attempt": 2.624,
+   "raw_bps": 62.5,
+   "effective_payload_bps": 24.39,
+   "crc_ok": true,
+   "decoded_hex": "e7b3a86cdbf660b8",
+   "payload_match": true,
+   "commit_sha256_before_decode": "3ca3092a58575d365efcb7e2a7aa9ed82ef5dc24d307005ef068272ec9cff130",
+   "secret_hex_revealed_after": "e7b3a86cdbf660b8",
+   "secret_bits": 64
+  },
+  "quiet_wall_s": 3.23,
+  "loaded_blind_64bit_core2": {
+   "mode": "v2_manchester_hamming_crc_arq",
+   "half_slot_ms": 8.0,
+   "bit_period_ms": 16.0,
+   "core": 2,
+   "payload_bytes": 8,
+   "attempts_used": 3,
+   "attempt_raw_coded_errors": [
+    48,
+    51,
+    55
+   ],
+   "attempt_crc_ok": [
+    false,
+    false,
+    false
+   ],
+   "attempt_half_slot_ms": [
+    8.0,
+    12.0,
+    20.0
+   ],
+   "total_raw_coded_errors": 154,
+   "total_raw_coded_bits": 420,
+   "total_hamming_corrections": 41,
+   "total_air_seconds": 13.12,
+   "latency_seconds_per_attempt": 6.56,
+   "raw_bps": 25.0,
+   "effective_payload_bps": 4.88,
+   "crc_ok": false,
+   "decoded_hex": "1d0f0f70f0f80f4f",
+   "payload_match": false,
+   "commit_sha256_before_decode": "a2eda9ac573a8372bc56688182703f9ffcfe79503ed3364237db977f26a49c86",
+   "secret_hex_revealed_after": "ddb61b789a287b73",
+   "secret_bits": 64
+  },
+  "loaded_wall_s": 15.62,
+  "parallel_pairs": {
+   "core1": {
+    "mode": "v2_manchester_hamming_crc_arq",
+    "half_slot_ms": 8.0,
+    "bit_period_ms": 16.0,
+    "core": 1,
+    "payload_bytes": 8,
+    "attempts_used": 3,
+    "attempt_raw_coded_errors": [
+     19,
+     17,
+     28
+    ],
+    "attempt_crc_ok": [
+     false,
+     false,
+     false
+    ],
+    "attempt_half_slot_ms": [
+     8.0,
+     12.0,
+     20.0
+    ],
+    "total_raw_coded_errors": 64,
+    "total_raw_coded_bits": 420,
+    "total_hamming_corrections": 32,
+    "total_air_seconds": 13.12,
+    "latency_seconds_per_attempt": 6.56,
+    "raw_bps": 25.0,
+    "effective_payload_bps": 4.88,
+    "crc_ok": false,
+    "decoded_hex": "efc076f4513fb0ea",
+    "payload_match": false,
+    "commit_sha256_before_decode": "f7a931a36dfdaa1294e27eaa2ef4c98d7c432b26e9b59be3c2928d6b7690e3d1",
+    "secret_hex_revealed_after": "e5c476846137bfea",
+    "secret_bits": 64
+   },
+   "core3": {
+    "mode": "v2_manchester_hamming_crc_arq",
+    "half_slot_ms": 8.0,
+    "bit_period_ms": 16.0,
+    "core": 3,
+    "payload_bytes": 8,
+    "attempts_used": 3,
+    "attempt_raw_coded_errors": [
+     13,
+     21,
+     24
+    ],
+    "attempt_crc_ok": [
+     false,
+     false,
+     false
+    ],
+    "attempt_half_slot_ms": [
+     8.0,
+     12.0,
+     20.0
+    ],
+    "total_raw_coded_errors": 58,
+    "total_raw_coded_bits": 420,
+    "total_hamming_corrections": 29,
+    "total_air_seconds": 13.12,
+    "latency_seconds_per_attempt": 6.56,
+    "raw_bps": 25.0,
+    "effective_payload_bps": 4.88,
+    "crc_ok": false,
+    "decoded_hex": "cfd0e5f208cf50c8",
+    "payload_match": false,
+    "commit_sha256_before_decode": "edd473756373b9db47a2aec7068752e379d9531c916ce432a55dd01d70b97606",
+    "secret_hex_revealed_after": "c0d6e5f298c951c8",
+    "secret_bits": 64
+   }
+  },
+  "parallel_wall_s": 15.54
+ },
+ "cost_usd_exact": 0.0,
+ "rented": false,
+ "model_calls": 0,
+ "outward_posts": 0,
+ "hypothetical_model_tokens_if_2000_per_task": {
+  "100": 200000,
+  "1000": 2000000,
+  "usd_at_0.10_per_1M": {
+   "100": 0.02,
+   "1000": 0.2
+  },
+  "usd_at_1_per_1M": {
+   "100": 0.2,
+   "1000": 2.0
+  },
+  "usd_at_5_per_1M": {
+   "100": 1.0,
+   "1000": 10.0
+  }
+ }
+}
