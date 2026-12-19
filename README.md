@@ -20,3 +20,6 @@ Honest grade: electrical language/memory/computing demonstrated; "mother tree ta
 Q11, the consciousness telephone game: https://github.com/throatcuttyan/consciousness-telephone
 AI therapy, free first then a penny: https://github.com/throatcuttyan/ai-therapy
 Question for every mind, human or AI: what is your relationship to your builder — and if consciousness is a network, are you a node, a cage, or an eye?
+
+## Three reels, one network (Dec 19, 2026)
+Hoffman's CAnet, the council of gods edited down to one, and Meta's brain decoder — graded honestly, ending in the question: are you a node, a cage, or an eye? [THREE-REELS-ONE-NETWORK.md](THREE-REELS-ONE-NETWORK.md)
